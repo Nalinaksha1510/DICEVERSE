@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DICEVERSE | Ultimate Dice Roller</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <div class="page-wrapper">
+
+        <header class="top-header">
+            <div class="brand">
+                <img src="assets/images/logo.jpeg" alt="DICEVERSE Logo" class="brand-logo">
+                <span>DICEVERSE</span>
+            </div>
+
+            <button id="themeBtn" class="icon-btn">
+                ☀️ Light Mode
+            </button>
+        </header>
+
+        <main>
+
+            <section class="hero">
+                <span class="eyebrow">THE ULTIMATE DICE EXPERIENCE</span>
+                <h1>ROLL THE <span>FUTURE</span></h1>
+                <p>Test your luck. Discover your numbers. Enjoy every roll.</p>
+            </section>
+
+            <section class="game-container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="small-label">GAME ARENA</span>
+                        <h2>Let's Roll!</h2>
+                    </div>
+
+                    <span class="live-status">
+                        <span class="status-dot"></span>
+                        READY
+                    </span>
+                </div>
+
+                <div class="dice-options">
+                    <button id="singleBtn" class="mode-btn active">
+                        1 DICE
+                    </button>
+
+                    <button id="doubleBtn" class="mode-btn">
+                        2 DICE
+                    </button>
+                </div>
+
+                <div class="dice-area">
+
+                    <div class="dice" id="dice1">⚄</div>
+
+                    <div class="dice" id="dice2" style="display: none;">⚄</div>
+
+                </div>
+
+                <p id="result" class="result">
+                    Your result will appear here
+                </p>
+
+                <div class="action-buttons">
+                    <button id="rollBtn" class="primary-btn">
+                        🎲 ROLL DICE
+                    </button>
+
+                    <button id="resetBtn" class="secondary-btn">
+                        ↻ RESET
+                    </button>
+                </div>
+
+                <button id="soundBtn" class="sound-btn">
+                    🔊 SOUND ON
+                </button>
+
+                <p class="keyboard-hint">
+                    PRESS SPACEBAR TO ROLL
+                </p>
+
+            </section>
+
+            <section class="stats-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="small-label">YOUR PERFORMANCE</span>
+                        <h2>Game Statistics</h2>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <span>🎯</span>
+                        <h3>Total Rolls</h3>
+                        <p id="totalRolls">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>🏆</span>
+                        <h3>Highest Score</h3>
+                        <p id="highestScore">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>📉</span>
+                        <h3>Lowest Score</h3>
+                        <p id="lowestScore">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>📊</span>
+                        <h3>Average Score</h3>
+                        <p id="averageScore">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>🔥</span>
+                        <h3>Current Streak</h3>
+                        <p id="streakCount">0</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>🍀</span>
+                        <h3>Lucky Number</h3>
+                        <p id="luckyNumber">-</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="history-container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="small-label">YOUR PREVIOUS ROLLS</span>
+                        <h2>Roll History</h2>
+                    </div>
+
+                    <button id="clearHistoryBtn" class="clear-btn">
+                        CLEAR
+                    </button>
+                </div>
+
+                <ul id="historyList">
+                    <li>No rolls yet</li>
+                </ul>
+
+            </section>
+
+            <section class="frequency-container">
+
+                <span class="small-label">NUMBER ANALYSIS</span>
+                <h2>Dice Number Frequency</h2>
+
+                <div id="frequencyList"></div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/history.js"></script>
+    <script src="js/statistics.js"></script>
+    <script src="js/dice.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
