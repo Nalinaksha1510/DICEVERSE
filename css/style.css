@@ -382,3 +382,9 @@ body.light-theme .dice {
     background-repeat: no-repeat;
     border-radius: 20px;
 }
+
+body.light-theme .hero {
+    color: #ffffff;
+    --muted: #c9b4dd;
+    --pink: #ffb6e6;
+}
