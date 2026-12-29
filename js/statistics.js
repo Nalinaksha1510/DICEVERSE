@@ -12,7 +12,8 @@ const DiceStats = {
             this.frequencies[number - 1]++;
         });
 
-        this.streak++;
+        const last = this.scores[this.scores.length - 2];
+        this.streak = score === last ? this.streak + 1 : 1;
 
         this.render();
 
@@ -81,12 +82,10 @@ const DiceStats = {
 
             row.className = "frequency-row";
 
+            const totalDice = this.frequencies.reduce((a, b) => a + b, 0);
+
             const percentage =
-                this.scores.length === 0
-                    ? 0
-                    : (count / (this.scores.length *
-                        (document.getElementById("doubleBtn")
-                            .classList.contains("active") ? 2 : 1))) * 100;
+                totalDice === 0 ? 0 : (count / totalDice) * 100;
 
             row.innerHTML = `
                 <span>Dice ${index + 1}</span>
