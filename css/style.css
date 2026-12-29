@@ -388,3 +388,21 @@ body.light-theme .hero {
     --muted: #c9b4dd;
     --pink: #ffb6e6;
 }
+
+body {
+    padding-bottom: 90px;
+}
+
+.doc-btn {
+    display: block;
+    width: fit-content;
+    margin: 0 20px 25px auto;
+    padding: 12px 20px;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #7209b7, #c77dff);
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 18px #9d4edd;
+}
+
